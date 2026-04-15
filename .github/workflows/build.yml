@@ -19,11 +19,12 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
 
-    - name: Permissão para Gradle
-      run: chmod +x gradlew
+    - name: Configurar Gradle
+      uses: gradle/actions/setup-gradle@v3
 
     - name: Build APK Debug
-      run: ./gradlew assembleDebug
+      run: gradle assembleDebug
+      working-directory: ${{ github.workspace }}
 
     - name: Upload APK
       uses: actions/upload-artifact@v3
