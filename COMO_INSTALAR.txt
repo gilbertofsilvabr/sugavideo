@@ -1,0 +1,54 @@
+============================================
+  SUGA VIDEO - Como Gerar e Instalar o APK
+============================================
+
+OPÇÃO 1 - Android Studio (Recomendado, mais fácil)
+----------------------------------------------------
+1. Baixe e instale o Android Studio (gratuito):
+   https://developer.android.com/studio
+
+2. Abra o Android Studio
+3. Clique em "Open" e selecione a pasta "SugaVideo"
+4. Aguarde o projeto sincronizar (pode demorar alguns minutos na 1ª vez)
+5. No menu: Build > Build Bundle(s) / APK(s) > Build APK(s)
+6. Clique em "locate" quando aparecer a notificação
+7. O arquivo "app-debug.apk" estará pronto!
+
+OPÇÃO 2 - Script automático (requer Java instalado)
+----------------------------------------------------
+1. Instale o JDK 17: https://adoptium.net/
+2. Execute o arquivo: GERAR_APK.bat
+3. O APK será gerado automaticamente
+
+OPÇÃO 3 - GitHub Actions (online, sem instalar nada)
+----------------------------------------------------
+1. Crie uma conta gratuita em: https://github.com
+2. Crie um repositório e envie esta pasta
+3. O arquivo .github/workflows/build.yml já está configurado
+4. Vá em Actions > build > download do APK
+
+============================================
+  INSTALANDO NO CELULAR
+============================================
+
+1. Transfira o arquivo .apk para o celular (cabo USB ou WhatsApp)
+2. No celular, vá em: Configurações > Segurança
+3. Ative "Fontes desconhecidas" ou "Instalar apps desconhecidos"
+4. Abra o arquivo .apk e toque em Instalar
+5. Pronto! O Suga Video estará na sua tela inicial.
+
+============================================
+  COMO USAR O APP
+============================================
+
+1. Abra o Instagram e encontre o vídeo
+2. Toque nos 3 pontos (···) do post
+3. Selecione "Copiar link"
+4. Abra o Suga Video e toque em "Colar"
+5. Toque em "Baixar"
+6. O vídeo será salvo em: /Downloads/SugaVideo/
+
+DICA: Você também pode compartilhar diretamente do Instagram!
+No Instagram, toque em "Compartilhar" e escolha "Suga Video".
+
+============================================

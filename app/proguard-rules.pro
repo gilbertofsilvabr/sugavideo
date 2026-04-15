@@ -1,0 +1,4 @@
+-keep class com.sugavideo.app.** { *; }
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn okio.**
